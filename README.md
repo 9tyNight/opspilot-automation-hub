@@ -2,6 +2,8 @@
 
 A portfolio demo for a workflow automation builder that helps operations teams turn manual lead intake steps into repeatable processes.
 
+Live demo: https://9tynight.github.io/opspilot-automation-hub/
+
 ## What it demonstrates
 
 - React workflow canvas with selectable automation nodes
